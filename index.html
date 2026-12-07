@@ -1,13 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Custom Speech App</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Speech Practice App</title>
+    <style>
+        body {
+            font-family:'Times New Roman', Times, serif;
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+        input {
+            width: 70%;
+            padding: 8px;
+            font-size: 16px;
+    
+        }
+        button {
+            padding: 8px 12px;
+            font-size: 14px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+        li {
+            margin: 8px 0;
+            font-size: 18px;
+        }
+    </style>
 </head>
 <body>
-    <h1>Text-to-Speech Tool</h1>
-    <button id="speakButton">Speak</button>
-    <br><br>
+    <h1>Text-to-Speech Practice Tool</h1>
+    <input type="text" id="textInput" placeholder="Type something to speak..." />
+
+    <br /> 
+
+    <button id="speakButton">Speak & Save</button>
+    <button id="stopBtn">Stop</button>
+    <button id="removeBtn">Remove Last</button>
+    
+    <h2>Saved Phrases:</h2>
+    <ul id="phraseList"></ul>
 
     <script src="script.js"></script>
 
